@@ -156,13 +156,13 @@ h1 {
   color: white;
 }
 
-.primary-btn:hover:not(:disabled) {
-  background: #1d4ed8;
-}
-
 .primary-btn:disabled {
   background: #94a3b8;
   cursor: default;
+}
+
+.primary-btn:hover:not(:disabled) {
+  background: #1d4ed8;
 }
 
 .secondary-btn {
