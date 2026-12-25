@@ -39,8 +39,7 @@ export const DEFAULT_BOX_OPACITY: Record<Theme, { map: number; text: number }> =
 };
 
 type GeoJsonGeometry =
-  | { type: "Polygon"; coordinates: number[][][] }
-  | { type: "MultiPolygon"; coordinates: number[][][][] };
+  { type: "Polygon"; coordinates: number[][][] } | { type: "MultiPolygon"; coordinates: number[][][][] };
 
 interface PrefectureFeature {
   geometry: GeoJsonGeometry;
