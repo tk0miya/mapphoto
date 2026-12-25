@@ -1,11 +1,5 @@
 export type FontKey =
-  | "system"
-  | "noto-sans-jp"
-  | "noto-serif-jp"
-  | "shippori-mincho"
-  | "zen-maru-gothic"
-  | "klee-one"
-  | "rocknroll-one";
+  "system" | "noto-sans-jp" | "noto-serif-jp" | "shippori-mincho" | "zen-maru-gothic" | "klee-one" | "rocknroll-one";
 
 export interface FontPreset {
   key: FontKey;
