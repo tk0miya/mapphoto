@@ -22,7 +22,7 @@ KMZ は Google Maps My Maps から個別レイヤーを「KMZ としてエクス
 ## 設計上の判断
 
 **サーバーレス・無料運用を優先**
-すべての処理をブラウザ内で完結させ、ホスティングコストをゼロにする。GitHub Pages や Netlify への静的ファイル配信を想定している。
+画像の合成はブラウザ内で行い、GitHub Pages で静的配信してホスティングコストをゼロにする。唯一のサーバー側処理は My Maps の URL から KML を取得する部分で、CORS を回避するため Cloudflare Worker（`worker/`）が中継する。
 
 **HEIC 対応**
 iPhone で撮影した写真をそのまま扱えることを重視した。Safari や macOS Chrome のネイティブ対応を優先し、失敗時に libheif-js（HEVC 対応）へフォールバックする。
